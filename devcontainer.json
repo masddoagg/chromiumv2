@@ -1,0 +1,9 @@
+{
+  "name": "chromium-kasmvnc-fast",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "forwardPorts": [6901],
+  "postStartCommand": "bash /workspace/.devcontainer/startup.sh",
+  "remoteUser": "vscode"
+}
